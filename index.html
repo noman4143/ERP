@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Management System (ERP & CRM)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <nav class="sidebar">
+            <h2>My Business ERP</h2>
+            <ul>
+                <li onclick="showTab('dashboard')" class="active">Dashboard</li>
+                <li onclick="showTab('documents')">Documents</li>
+                <li onclick="showTab('crm')">CRM</li>
+                <li onclick="showTab('customers')">Customer Info</li>
+                <li onclick="showTab('invoices')">Invoices</li>
+                <li onclick="showTab('accounts')">Accounts Dept</li>
+                <li onclick="showTab('purchasing')">Purchasing</li>
+                <li onclick="showTab('delivery')">Delivery Notes</li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header>
+                <h1>Welcome! Your Dashboard is Ready</h1>
+            </header>
+
+            <div id="dashboard" class="tab-content active-tab">
+                <h3>Overview</h3>
+                <div class="stats-grid">
+                    <div class="st}at-card">
+                        <h4>Total Sales</h4>
+                        <p class="stat-value">$125,430</p>
+                        <p class="stat-change">+12% from last month</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4>Total Customers</h4>
+                        <p class="stat-value">247</p>
+                        <p class="stat-change">+8 new this month</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4>Pending Invoices</h4>
+                        <p class="stat-value">23</p>
+                        <p class="stat-change">$15,670 total</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4>Monthly Revenue</h4>
+                        <p class="stat-value">$45,230</p>
+                        <p class="stat-change">+5% from last month</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="documents" class="tab-content">
+                <h3>Document Management</h3>
+                <p>You will be able to upload and secure all your important documents here.</p>
+                <button>Upload New Document</button>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Document Name</th>
+                            <th>Type</th>
+                            <th>Upload Date</th>
+                            <th>Size</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Company Contract.pdf</td>
+                            <td>Contract</td>
+                            <td>2024-01-15</td>
+                            <td>2.3 MB</td>
+                            <td><button>View</button> <button>Download</button></td>
+                        </tr>
+                        <tr>
+                            <td>Tax Documents 2023.pdf</td>
+                            <td>Tax</td>
+                            <td>2024-01-10</td>
+                            <td>1.8 MB</td>
+                            <td><button>View</button> <button>Download</button></td>
+                        </tr>
+                        <tr>
+                            <td>Employee Handbook.docx</td>
+                            <td>HR</td>
+                            <td>2024-01-05</td>
+                            <td>5.2 MB</td>
+                            <td><button>View</button> <button>Download</button></td>
+                        </tr>
+                        <tr>
+                            <td>Financial Report Q4.pdf</td>
+                            <td>Finance</td>
+                            <td>2024-01-01</td>
+                            <td>3.1 MB</td>
+                            <td><button>View</button> <button>Download</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="crm" class="tab-content">
+                <h3>Customer Relationship Management (CRM)</h3>
+                <p>Keep a record of your communications and interactions with leads and clients here.</p>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Customer</th>
+                            <th>Last Interaction</th>
+                            <th>Type</th>
+                            <th>Status</th>
+                            <th>Next Follow-up</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>John Smith</td>
+                            <td>2024-01-20</td>
+                            <td>Email</td>
+                            <td>Active</td>
+                            <td>2024-02-01</td>
+                        </tr>
+                        <tr>
+                            <td>Sarah Johnson</td>
+                            <td>2024-01-18</td>
+                            <td>Phone Call</td>
+                            <td>Lead</td>
+                            <td>2024-01-25</td>
+                        </tr>
+                        <tr>
+                            <td>Mike Davis</td>
+                            <td>2024-01-15</td>
+                            <td>Meeting</td>
+                            <td>Prospect</td>
+                            <td>2024-01-30</td>
+                        </tr>
+                        <tr>
+                            <td>Emily Wilson</td>
+                            <td>2024-01-12</td>
+                            <td>Email</td>
+                            <td>Active</td>
+                            <td>2024-02-05</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="customers" class="tab-content">
+                <h3>Customer Contact List & Info</h3>
+                <p>Add new customers and securely store their contact information here.</p>
+                <button>Add New Customer</button>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Company</th>
+                            <th>Last Purchase</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>John Smith</td>
+                            <td>john.smith@email.com</td>
+                            <td>(555) 123-4567</td>
+                            <td>Tech Corp</td>
+                            <td>$2,450</td>
+                        </tr>
+                        <tr>
+                            <td>Sarah Johnson</td>
+                            <td>sarah.j@email.com</td>
+                            <td>(555) 234-5678</td>
+                            <td>Design Studio</td>
+                            <td>$1,890</td>
+                        </tr>
+                        <tr>
+                            <td>Mike Davis</td>
+                            <td>mike.davis@company.com</td>
+                            <td>(555) 345-6789</td>
+                            <td>Manufacturing Inc</td>
+                            <td>$5,230</td>
+                        </tr>
+                        <tr>
+                            <td>Emily Wilson</td>
+                            <td>emily.wilson@email.com</td>
+                            <td>(555) 456-7890</td>
+                            <td>Retail Chain</td>
+                            <td>$890</td>
+                        </tr>
+                        <tr>
+                            <td>David Brown</td>
+                            <td>david.brown@business.com</td>
+                            <td>(555) 567-8901</td>
+                            <td>Consulting LLC</td>
+                            <td>$3,450</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            </div>
+
+            <div id="invoices" class="tab-content">
+                <h3>Invoicing (Billing)</h3>
+                <p>Create new invoices for your customers and track your previous billing history.</p>
+                <button>Create New Invoice</button>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Invoice #</th>
+                            <th>Customer</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>INV-2024-001</td>
+                            <td>John Smith</td>
+                            <td>2024-01-15</td>
+                            <td>$2,450</td>
+                            <td>Paid</td>
+                            <td><button>View</button> <button>Print</button></td>
+                        </tr>
+                        <tr>
+                            <td>INV-2024-002</td>
+                            <td>Sarah Johnson</td>
+                            <td>2024-01-18</td>
+                            <td>$1,890</td>
+                            <td>Pending</td>
+                            <td><button>View</button> <button>Print</button></td>
+                        </tr>
+                        <tr>
+                            <td>INV-2024-003</td>
+                            <td>Mike Davis</td>
+                            <td>2024-01-20</td>
+                            <td>$5,230</td>
+                            <td>Paid</td>
+                            <td><button>View</button> <button>Print</button></td>
+                        </tr>
+                        <tr>
+                            <td>INV-2024-004</td>
+                            <td>Emily Wilson</td>
+                            <td>2024-01-22</td>
+                            <td>$890</td>
+                            <td>Overdue</td>
+                            <td><button>View</button> <button>Print</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="accounts" class="tab-content">
+                <h3>Accounts Department</h3>
+                <p>Manage your daily expenses and income here.</p>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Description</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                            <th>Category</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2024-01-20</td>
+                            <td>Office Supplies Purchase</td>
+                            <td>Expense</td>
+                            <td>$245</td>
+                            <td>Operations</td>
+                        </tr>
+                        <tr>
+                            <td>2024-01-19</td>
+                            <td>Client Payment - INV-2024-001</td>
+                            <td>Income</td>
+                            <td>$2,450</td>
+                            <td>Sales</td>
+                        </tr>
+                        <tr>
+                            <td>2024-01-18</td>
+                            <td>Software Subscription</td>
+                            <td>Expense</td>
+                            <td>$99</td>
+                            <td>Technology</td>
+                        </tr>
+                        <tr>
+                            <td>2024-01-17</td>
+                            <td>Marketing Campaign</td>
+                            <td>Expense</td>
+                            <td>$1,200</td>
+                            <td>Marketing</td>
+                        </tr>
+                        <tr>
+                            <td>2024-01-16</td>
+                            <td>Client Payment - INV-2024-003</td>
+                            <td>Income</td>
+                            <td>$5,230</td>
+                            <td>Sales</td>
+                        </tr>
+                        <tr>
+                            <td>2024-01-15</td>
+                            <td>Rent Payment</td>
+                            <td>Expense</td>
+                            <td>$2,500</td>
+                            <td>Facilities</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="purchasing" class="tab-content">
+                <h3>Purchasing</h3>
+                <p>Keep records of items purchased from vendors and suppliers.</p>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>PO #</th>
+                            <th>Vendor</th>
+                            <th>Items</th>
+                            <th>Date</th>
+                            <th>Total Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>PO-2024-001</td>
+                            <td>Office Depot</td>
+                            <td>Office Supplies (Paper, Pens, etc.)</td>
+                            <td>2024-01-10</td>
+                            <td>$245</td>
+                            <td>Received</td>
+                        </tr>
+                        <tr>
+                            <td>PO-2024-002</td>
+                            <td>Tech Solutions Inc</td>
+                            <td>Software Licenses</td>
+                            <td>2024-01-08</td>
+                            <td>$1,200</td>
+                            <td>Delivered</td>
+                        </tr>
+                        <tr>
+                            <td>PO-2024-003</td>
+                            <td>Marketing Pro</td>
+                            <td>Marketing Materials</td>
+                            <td>2024-01-05</td>
+                            <td>$850</td>
+                            <td>Pending</td>
+                        </tr>
+                        <tr>
+                            <td>PO-2024-004</td>
+                            <td>Facility Services</td>
+                            <td>Cleaning Supplies</td>
+                            <td>2024-01-03</td>
+                            <td>$150</td>
+                            <td>Received</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="delivery" class="tab-content">
+                <h3>Delivery Notes</h3>
+                <p>Generate and print delivery notes and challans for dispatching goods.</p>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>DN #</th>
+                            <th>Customer</th>
+                            <th>Items Delivered</th>
+                            <th>Delivery Date</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>DN-2024-001</td>
+                            <td>John Smith</td>
+                            <td>Product A (5 units), Product B (3 units)</td>
+                            <td>2024-01-16</td>
+                            <td>Delivered</td>
+                            <td><button>View</button> <button>Print</button></td>
+                        </tr>
+                        <tr>
+                            <td>DN-2024-002</td>
+                            <td>Sarah Johnson</td>
+                            <td>Service Package</td>
+                            <td>2024-01-19</td>
+                            <td>In Transit</td>
+                            <td><button>View</button> <button>Print</button></td>
+                        </tr>
+                        <tr>
+                            <td>DN-2024-003</td>
+                            <td>Mike Davis</td>
+                            <td>Equipment Set (2 items)</td>
+                            <td>2024-01-21</td>
+                            <td>Delivered</td>
+                            <td><button>View</button> <button>Print</button></td>
+                        </tr>
+                        <tr>
+                            <td>DN-2024-004</td>
+                            <td>Emily Wilson</td>
+                            <td>Retail Items (10 units)</td>
+                            <td>2024-01-23</td>
+                            <td>Pending</td>
+                            <td><button>View</button> <button>Print</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
